@@ -13,6 +13,13 @@ This implementation demonstrates how to retrieve relevant information from an ex
 - Retrieved relevant document chunks based on user queries.
 - Used the retrieved context with the Mistral model to generate answers.
 
+## Testing and Observations
+
+- Tested the application with questions whose answers were available and unavailable in the source document.
+- Observed how the application retrieves relevant information and generates context-based answers.
+- Learned that prompt instructions can reduce hallucinations but cannot completely eliminate them.
+- Understood the importance of testing and prompt refinement in RAG applications.
+
 ## Technologies
 
 - Python
